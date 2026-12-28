@@ -1,5 +1,7 @@
 # SYSTEM_ARCHITECTURE.md — Split-Roads
 
+> **Design status (reviewed 2026-12-28):** This document describes the intended architecture, not a verified deployment. The [implementation status](IMPLEMENTATION_STATUS.md) maps source-backed components and gaps; the [delivery roadmap](DELIVERY_ROADMAP.md) defines the evidence required to close them. Broker/event capture, production replay, external integrations and scale claims must remain unverified until demonstrated.
+
 > Companion to `CLAUDE.md` Part III. This is the engineering source of truth for system structure.
 > Canonical vocabulary (`IntentEvent`, `IntentSession`, `Phantom`, `DecisionNode`, …) is defined in `CLAUDE.md` §3.5.
 
