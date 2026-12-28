@@ -1,5 +1,7 @@
 # PRODUCT_ROADMAP.md — Split-Roads
 
+> **Planning status (reviewed 2026-12-28):** All staffing, commercial, cohort, performance and timeline figures in this strategic roadmap are proposals, not actuals. See [implementation status](IMPLEMENTATION_STATUS.md) for source-backed capabilities and [delivery roadmap](DELIVERY_ROADMAP.md) for executable next-stage acceptance gates.
+
 > Five phases, each with a name that states its thesis. Phases gate on **exit criteria, not dates** — dates below are planning estimates, not promises. Every phase carries a *dataset milestone* (per `DATA_MOAT.md` §6.4): the corpus is a deliverable.
 
 ---
